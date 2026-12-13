@@ -26,6 +26,7 @@ Windows10/11デスクトップ向けの合成音声や音楽ファイルを利�
 
 * [ストアページ](https://www.microsoft.com/store/apps/9P44GTTGB3Q6?ca=github_io)
 * 2022年 提供開始
+* [更新履歴](/VoiClo/updates)
 * [プライバシーポリシー](/VoiClo/privacy-policy)
 * v1.2.0以前は VoiceOfClock という名前で公開していました
 
