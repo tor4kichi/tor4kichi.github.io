@@ -2,6 +2,13 @@
 
 ![VoiCloのアイコン画像](Square44x44Logo.scale-200.png)
 
+## v2.1.9
+
+* 起動できない問題に対処しました
+* フィードバック用のフォームを作成しました
+  * https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAAZAAObntfNUQ1hMVTY2MjI5Q0ZHQ0ZGTkVZT1E1ME43SC4u
+* 初回起動時にスタートアップ登録を求める動作を削除しました
+
 ## v2.1.4
 
 * クラッシュの原因となっていたため、アプリのトリミングオプションを削除しました。
